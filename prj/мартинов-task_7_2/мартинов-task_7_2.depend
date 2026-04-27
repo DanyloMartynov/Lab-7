@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1774459290 source:c:\bmtp-lab7-Мартинов\prj\мартинов-task_7_2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<locale.h>
+	<windows.h>
+
